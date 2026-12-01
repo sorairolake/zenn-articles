@@ -29,4 +29,4 @@ jobs:
           npm ci
           npx prettier -v
       - name: Run formatter in check mode
-        run: npx prettier -c "**.{json,md,yaml,yml}"
+        run: npx prettier -c "**.{json,json5,md,yaml,yml}"
