@@ -20,4 +20,4 @@ lint:
 
 # Run the linter for GitHub Actions workflow files
 lint-github-actions:
-    jactionlint --verbose --profile correctness
+    arbitre --verbose --profile correctness
